@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:26:56Z",
+  "generated_at": "2026-12-21T16:45:33Z",
   "source": "GitHub REST API + GitLab REST API (pre-computed)",
   "repos": {
     "github.com/absint/compcert": {
@@ -265,8 +265,8 @@
       "default_branch": "main",
       "pushed_at": "2026-06-10T08:24:44Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:25:53Z",
-      "etag": "\"ecc2615ce0f69d366af731778d11a2549d724e517c0fb083b01523c775cc0266\""
+      "fetched_at": "2026-12-21T16:45:30Z",
+      "etag": "\"7ac0698611c6921282851e177d5b56d96bdcc8a9da4d746853f70a799a824568\""
     },
     "github.com/eeeslab/corev-binutils-gdb": {
       "repo": "github.com/EEESlab/corev-binutils-gdb",
@@ -797,15 +797,15 @@
       "default_branch": "master",
       "pushed_at": "2026-11-23T16:51:54Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:25:28Z",
-      "etag": "\"48762d05250819ab049073021749b7c8d4492297c8c54a8abe36d25c99ff8379\""
+      "fetched_at": "2026-12-21T16:45:24Z",
+      "etag": "\"732d329d93858cc281587a69424c04a407bf089dacea5bc6d12c1621402cb63d\""
     },
     "github.com/openhwfoundation/cv-hpdcache": {
       "repo": "github.com/openhwfoundation/cv-hpdcache",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cv-hpdcache",
-      "stars": 124,
+      "stars": 125,
       "forks": 63,
       "watchers": 13,
       "open_issues": 17,
@@ -816,34 +816,34 @@
       "default_branch": "master",
       "pushed_at": "2026-12-09T09:56:49Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:25:42Z",
-      "etag": "\"d3b936130655cdc4fa77d007cef8250818c5a16d47aaf39bb6c9ffd1ed13d000\""
+      "fetched_at": "2026-12-21T16:45:27Z",
+      "etag": "\"bc3c204a2986e8c55eb81d2fe3c30b3c7efb73cc020cd959e2aa5d78ed5dfcfa\""
     },
     "github.com/openhwfoundation/cva6": {
       "repo": "github.com/openhwfoundation/cva6",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cva6",
-      "stars": 3247,
-      "forks": 1084,
+      "stars": 3261,
+      "forks": 1091,
       "watchers": 90,
-      "open_issues": 286,
-      "commits": 8247,
-      "contributors": 266,
+      "open_issues": 317,
+      "commits": 8290,
+      "contributors": 269,
       "language": "Assembly",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T22:08:48Z",
+      "pushed_at": "2026-12-18T18:34:21Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:25:24Z",
-      "etag": "\"3afc1ab36bfec101df75da3bcb14e26c525cd0e4adc8427b7e82c9ee97f6b97e\""
+      "fetched_at": "2026-12-21T16:45:22Z",
+      "etag": "\"478e1e884de55e8eba5528062f22b8b3c7d4a9a42f2383ec66fd06286c443554\""
     },
     "github.com/openhwfoundation/cve2": {
       "repo": "github.com/openhwfoundation/cve2",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cve2",
-      "stars": 76,
+      "stars": 77,
       "forks": 50,
       "watchers": 7,
       "open_issues": 176,
@@ -854,8 +854,8 @@
       "default_branch": "main",
       "pushed_at": "2026-12-07T02:03:42Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:25:18Z",
-      "etag": "\"821849b903256b625a554c4d6f2b5b6d7ef1c6cde5a6532fb79965d73fd040c8\""
+      "fetched_at": "2026-12-21T16:45:19Z",
+      "etag": "\"ee1321665bed340fe4047676ee317804bec3b697cdf1814f3daee4bc801b4a23\""
     },
     "github.com/openhwfoundation/meta-cva6-yocto": {
       "repo": "github.com/openhwfoundation/meta-cva6-yocto",
@@ -873,8 +873,8 @@
       "default_branch": "main",
       "pushed_at": "2026-01-26T11:47:10Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:26:16Z",
-      "etag": "\"dcf3e76b269f0b6a0d6e756bca64ce0487a470f8608f091fecd9272d38ac0a91\""
+      "fetched_at": "2026-12-21T16:45:33Z",
+      "etag": "\"3b0ff102ddbe0b010f44602fcb8ab24220b8bce960a0d83ce73b8a9d3cef8df1\""
     },
     "github.com/pulp-platform/ara": {
       "repo": "github.com/pulp-platform/ara",
